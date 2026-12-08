@@ -23,7 +23,6 @@ MovieLens 100K: https://files.grouplens.org/datasets/movielens/ml-100k.zip   (do
 MovieLens 1M:   https://raw.githubusercontent.com/khanhnamle1994/movielens/master/
 Goodbooks-10k:  https://raw.githubusercontent.com/zygmuntz/goodbooks-10k/master/
 ```
-No login or API key is needed.
 
 ### How to Run the Code:
 The notebook runs top to bottom in Google Colab.
